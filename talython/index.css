@@ -1,0 +1,24 @@
+.botao{
+    margin-top:30px;
+    padding:16px 38px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#2E7D32,#43A047);
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:.5px;
+    cursor:pointer;
+    transition:.35s ease;
+    box-shadow:0 8px 20px rgba(46,125,50,.25);
+}
+
+.botao:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 30px rgba(46,125,50,.35);
+    background:linear-gradient(135deg,#256b2b,#388E3C);
+}
+
+.botao:active{
+    transform:scale(.97);
+}
